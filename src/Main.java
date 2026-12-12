@@ -16,7 +16,7 @@ import observer.PainelConsumo;
 
 public class Main {
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         Grupo casa = new Grupo("Casa");
         Grupo terreo = new Grupo("Térreo");
         Grupo sala = new Grupo("Sala");
